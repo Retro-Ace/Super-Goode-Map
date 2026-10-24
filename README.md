@@ -12,19 +12,16 @@ The site turns Phil Goode's review posts into a browsable restaurant map and lis
 
 ## Current Project State
 
-As of 2026-05-17, the canonical web-map dataset in [`data/locations.json`](data/locations.json) contains 446 restaurants.
+As of 2026-10-24, the canonical dataset contains **512 locations**: **511 with verified business coordinates** and **Casazza House Pizza with a clearly labeled approximate Wrigleyville-area pin**.
 
-- 36 restaurants score 9.0 and up
-- 295 restaurants score in the 8.x range
-- 114 restaurants score in the 7.x range
-- 1 restaurant currently scores below 7.0
-- 446 of 446 restaurants currently have coordinates
-- 445 of 446 restaurants currently have subtitles, and 446 of 446 have review URLs
-- 445 of 446 restaurants currently have a populated `googlePlaceUrl`
-- 254 of 446 restaurants currently keep a stored `directionsUrl`
-- 1 row intentionally leaves `googlePlaceUrl` blank and falls back to `directionsUrl`: `Dorrie's Kitchen`
-- Source types currently break down to 427 `structured-data` rows and 19 `sheet` rows
-- Recent data-pipeline fixes now keep same-name different-address locations separate during sheet sync, and the latest coordinate cleanup added the stored map point for `NYC HALAL EATS`
+- Score tiers: 40 at 9.0+, 336 in 8.x, 134 in 7.x, and two below 7.0
+- All 512 records have map coordinates and review URLs; 511 have subtitles and `googlePlaceUrl`; 282 have a stored `directionsUrl`
+- Source types: 426 `structured-data`, 58 `sheet`, 28 `manual`
+- Added the missing recent reviews, including India Foodie, and updated Rand Red Hots (7.8), Pizza Boy Chicago (8.4 sandwich / 7.9 slice), and 7 Wings Co (8.5, formerly Fry N' Wings). Earlier review details are retained in notes.
+- Repaired Wing Works' coordinates and city (Palos Heights), plus Gianorio's Deli's missing coordinates. India Foodie's 8.2 score, Tikka Masala category and exact business coordinates are corrected.
+- Casazza's 8.7 review is included with **area-only** location text. Its pin is not a kitchen or pickup address; confirm instructions through [Casazza's ordering page](https://www.hotplate.com/casazzahousepizza) before traveling.
+- The mobile app's preview/production configuration uses this repository's root `locations.json`. A fresh app launch fetches the live feed, with cached snapshot and bundled seed fallbacks if unavailable. Fully close and reopen an already-running app to refresh its in-memory snapshot. No new app binary is required for this data publication.
+- [October 24 publication details](docs/updates/2026-10-24-map-data.md) record the data changes and location caveat.
 
 Current source-of-truth layout:
 
@@ -164,7 +161,7 @@ That refresh keeps these files aligned:
 
 The sheet-sync workflow now uses that same refresh path before committing, so approved add and remove requests can keep the JSON mirror, CSV export, and embedded fallback snapshot in sync automatically.
 
-The CSV export keeps its existing header order and legacy columns while still exporting current dataset fields like `googlePlaceUrl`.
+The CSV export keeps its existing header order and legacy columns while exporting current dataset fields like `googlePlaceUrl`. Review-specific metadata is preserved only when normalized name, street address and review shortcode match, preventing older review dates or media from being copied into a repeat visit or a different branch. CSV media paths identify an optional local archive; archive videos/thumbnails are not uploaded as part of this site update.
 
 ## Repository Structure
 
@@ -190,3 +187,4 @@ This project is hosted as a static GitHub Pages site directly from the repositor
 - no build pipeline
 - committed JSON files are the live shared dataset
 - GitHub Actions handles data ingestion automation, not app hosting
+

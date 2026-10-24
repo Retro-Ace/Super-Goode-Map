@@ -36,6 +36,15 @@ function normalizeName(value) {
     .toLowerCase();
 }
 
+function exportMetadataKey(row) {
+  // Dates and media belong to a particular review at a particular branch.
+  // A name-only match can carry an older review's media into a repeat visit
+  // or copy another branch's upload date into a new location.
+  const review = String(row.reviewUrl ?? '').match(/\/(?:reel|p)\/([^/?#]+)/)?.[1]
+    || String(row.reviewUrl ?? '').split(/[?#]/)[0].replace(/\/$/, '');
+  return [normalizeName(row.name), normalizeName(row.address), review].join('|');
+}
+
 function stringifyJson(value) {
   return `${JSON.stringify(value, null, 2)}\n`;
 }
@@ -145,8 +154,8 @@ async function readExistingCsv() {
       headers.forEach((header, index) => {
         row[header] = valueRow[index] ?? '';
       });
-      const key = normalizeName(row.name);
-      if (key && !rowMap.has(key)) {
+      const key = exportMetadataKey(row);
+      if (row.name && !rowMap.has(key)) {
         rowMap.set(key, row);
       }
     }
@@ -187,7 +196,7 @@ function buildCsvText(locations, headers, rowMap) {
   const lines = [headers.map(escapeCsv).join(',')];
 
   for (const location of locations) {
-    const preserved = rowMap.get(normalizeName(location.name)) || {};
+    const preserved = rowMap.get(exportMetadataKey(location)) || {};
     const line = headers.map((header) => {
       if (CANONICAL_EXPORT_FIELDS.has(header)) {
         return escapeCsv(location[header] ?? '');
