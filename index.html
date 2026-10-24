@@ -6,7 +6,7 @@
   <title>Super Goode Map</title>
   <link rel="icon" href="https://static.wixstatic.com/media/5ca2b9_94514466d76d421d9c21b29de7b2e2c9~mv2.png/v1/fill/w_41,h_40,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/5ca2b9_94514466d76d421d9c21b29de7b2e2c9~mv2.png" />
   <link rel="preconnect" href="https://unpkg.com">
-  <link rel="preconnect" href="https://a.basemaps.cartocdn.com">
+  <link rel="preconnect" href="https://tile.openstreetmap.org">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
   <style>
@@ -1992,9 +1992,9 @@
       }).setView([41.8781, -87.6298], 9);
       window.map = state.map;
 
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
-        subdomains: 'abcd',
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+        maxNativeZoom: 19,
         maxZoom: 20
       }).addTo(state.map);
 

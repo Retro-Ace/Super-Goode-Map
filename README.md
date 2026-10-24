@@ -32,6 +32,10 @@ Current source-of-truth layout:
 
 The app first tries `./data/locations.json`, then falls back to `./locations.json`, and finally uses the embedded snapshot in `index.html` if the shared JSON files cannot be loaded.
 
+## Map background
+
+The web map uses the standard OpenStreetMap tile layer with visible attribution. This replaces the previous CARTO background that returned API-key-required images during publication checks. Search, pins, popups and map controls keep their existing behavior.
+
 ## What The Site Does Now
 
 - Renders restaurant pins on a Leaflet map with score-tier colors
