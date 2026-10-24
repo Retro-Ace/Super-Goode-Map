@@ -241,7 +241,7 @@
     "requestType": "add",
     "name": "Pizza Boy Chicago",
     "score": 8.4,
-    "subtitle": "Vodka chicken Parmesan sandwich: 8.4/10; Nonna’s New York slice: 7.9/10",
+    "subtitle": "Vodka chicken Parmesan sandwich: 8.4/10; Nonna's New York slice: 7.9/10",
     "address": "6694 N Northwest Hwy",
     "city": "Chicago",
     "state": "IL",
@@ -252,7 +252,7 @@
     "reviewUrl": "https://www.instagram.com/reel/DewYilmhVvb/",
     "sourceType": "structured-data",
     "confidence": "medium",
-    "notes": "Review 2026-10-21: Vodka chicken Parmesan sandwich: 8.4/10; Nonna’s New York slice: 7.9/10. Address and business pin verified 2026-10-23. Intentional re-review; original map entry is a different pizza review. Map score represents vodka chicken parmesan sandwich; no combined rating inferred. Previous review retained: Pizza Boy Chicago; 8.3/10; Phil ate The Don detroit style pizza.; https://www.instagram.com/reel/CuhB-H8LUIR/"
+    "notes": "Review 2026-10-21: Vodka chicken Parmesan sandwich: 8.4/10; Nonna's New York slice: 7.9/10. Address and business pin verified 2026-10-23. Intentional re-review; original map entry is a different pizza review. Map score represents vodka chicken parmesan sandwich; no combined rating inferred. Previous review retained: Pizza Boy Chicago; 8.3/10; Phil ate The Don detroit style pizza.; https://www.instagram.com/reel/CuhB-H8LUIR/"
   },
   {
     "requestType": "add",
@@ -8263,7 +8263,7 @@
   },
   {
     "requestType": "add",
-    "name": "Johnny’s Beef and Gyros",
+    "name": "Johnny's Beef and Gyros",
     "score": 7.7,
     "subtitle": "Italian beef with hot giardiniera",
     "address": "2300 N Lincoln Ave",
@@ -8314,7 +8314,7 @@
   },
   {
     "requestType": "add",
-    "name": "Moon’s Sandwich Shop",
+    "name": "Moon's Sandwich Shop",
     "score": 8.1,
     "subtitle": "Corned beef sandwich",
     "address": "16 S Western Ave",
@@ -8331,7 +8331,7 @@
   },
   {
     "requestType": "add",
-    "name": "Brandt’s of Palatine",
+    "name": "Brandt's of Palatine",
     "score": 7.7,
     "subtitle": "Bacon cheeseburger",
     "address": "807 W Northwest Hwy",
@@ -8382,7 +8382,7 @@
   },
   {
     "requestType": "add",
-    "name": "Godfather’s Eatery",
+    "name": "Godfather's Eatery",
     "score": 8.4,
     "subtitle": "Meatball sub",
     "address": "301 S State St",
@@ -8399,7 +8399,7 @@
   },
   {
     "requestType": "add",
-    "name": "Bobby’s Fried Chicken",
+    "name": "Bobby's Fried Chicken",
     "score": 9,
     "subtitle": "Buttermilk fried chicken sandwich",
     "address": "135 N Kedzie Ave Unit C-109",
@@ -8416,7 +8416,7 @@
   },
   {
     "requestType": "add",
-    "name": "Kosta’s Gyros",
+    "name": "Kosta's Gyros",
     "score": 7.7,
     "subtitle": "Italian gyros",
     "address": "4053 W Algonquin Rd",
@@ -8433,7 +8433,7 @@
   },
   {
     "requestType": "add",
-    "name": "Capt’n Nemo’s",
+    "name": "Capt'n Nemo's",
     "score": 7.5,
     "subtitle": "North Italian sub",
     "address": "38 Green Bay Rd",
@@ -8450,7 +8450,7 @@
   },
   {
     "requestType": "add",
-    "name": "Lina’s Filipino Marketplace",
+    "name": "Lina's Filipino Marketplace",
     "score": 8.2,
     "subtitle": "Longanisa and tocino plate",
     "address": "10 Tyler Creek Plaza",
@@ -8467,7 +8467,7 @@
   },
   {
     "requestType": "add",
-    "name": "Al’s Hot Dogs",
+    "name": "Al's Hot Dogs",
     "score": 8.3,
     "subtitle": "Philly cheesesteak",
     "address": "3970 IL-22",
@@ -8484,7 +8484,7 @@
   },
   {
     "requestType": "add",
-    "name": "Bronzeville Hoagie’s and Panini’s",
+    "name": "Bronzeville Hoagie's and Panini's",
     "score": 8.2,
     "subtitle": "35th Street Hoagie",
     "address": "238 E 35th St",
@@ -8535,7 +8535,7 @@
   },
   {
     "requestType": "add",
-    "name": "Schneider’s Deli",
+    "name": "Schneider's Deli",
     "score": 8.8,
     "subtitle": "Pastrami Reuben",
     "address": "600 N La Salle Dr",
@@ -8620,7 +8620,7 @@
   },
   {
     "requestType": "add",
-    "name": "Freddy’s Pizza",
+    "name": "Freddy's Pizza",
     "score": 8.5,
     "subtitle": "Chicken Parmesan sandwich with giardiniera",
     "address": "1600 S 61st Ave",
@@ -8637,7 +8637,7 @@
   },
   {
     "requestType": "add",
-    "name": "Joanie’s Pizzeria of Long Grove",
+    "name": "Joanie's Pizzeria of Long Grove",
     "score": 7.9,
     "subtitle": "Detroit pizza with Italian beef and giardiniera",
     "address": "235 Robert Parker Coffin Rd",
