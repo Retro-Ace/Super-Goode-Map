@@ -8226,5 +8226,21 @@
     "sourceType": "sheet",
     "confidence": "medium",
     "notes": ""
+  },
+  {
+    "name": "India Foodie",
+    "score": 8.2,
+    "subtitle": "Tikka Masala",
+    "address": "698 S Barrington",
+    "city": "Streamwood",
+    "state": "IL",
+    "lat": 42.0322086,
+    "lng": -88.1445033,
+    "googlePlaceUrl": "https://www.google.com/maps/search/?api=1&query=India%20Foodie%2C%20698%20S%20Barrington%2C%20Streamwood%2C%20IL",
+    "directionsUrl": "",
+    "reviewUrl": "https://www.instagram.com/reel/DbA82CwTcB0/?igsh=MW9uNmQ3YXhyeTU4dg==",
+    "sourceType": "sheet",
+    "confidence": "medium",
+    "notes": ""
   }
 ]

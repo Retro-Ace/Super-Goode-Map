@@ -470,5 +470,12 @@
   "0s100 winfield rd, winfield, il, usa": {
     "status": "not-found",
     "updatedAt": "2026-08-18T03:38:00.477Z"
+  },
+  "698 s barrington, streamwood, il, usa": {
+    "status": "ok",
+    "lat": 42.0322086,
+    "lng": -88.1445033,
+    "displayName": "Barrington Road, Streamwood, Schaumburg Township, Cook County, Illinois, 60133, United States",
+    "updatedAt": "2026-10-24T01:17:41.226Z"
   }
 }
