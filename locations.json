@@ -8704,6 +8704,7 @@
     "notes": "Approximate neighborhood pin only, not the kitchen or pickup address. Included with available information on 2026-10-24 at the user's request. Limited pizza drops; confirm the actual pickup instructions before traveling: https://www.hotplate.com/casazzahousepizza . Review 2026-09-28: pepperoni, jalapeno and hot honey Detroit-style pizza, 8.7/10. Phil identifies Wrigleyville in the review. Area coordinates rounded from the public Wrigleyville neighborhood point (41.94702, -87.65648), https://mapcarta.com/35959986 ; no residential address inferred."
   },
   {
+    "requestType": "add",
     "name": "Taste of Kawayan",
     "score": 8.5,
     "subtitle": "La Paz Batchoy",
@@ -8720,6 +8721,7 @@
     "notes": "Review 2026-12-02: La Paz Batchoy; 8.5/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03."
   },
   {
+    "requestType": "add",
     "name": "Ozzie's Italian Deli",
     "score": 8,
     "subtitle": "Italian sub with hot giardiniera and mayo",
@@ -8736,6 +8738,7 @@
     "notes": "Review 2026-11-30: Italian sub with hot giardiniera and mayo; 8.0/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03. Business website and review use Melrose Park; Google Maps labels the identical 11158 W Grand Ave location Northlake."
   },
   {
+    "requestType": "add",
     "name": "Dear Phal",
     "score": 8.7,
     "subtitle": "Spicy Parmesan garlic spicy bowl — approximate Lansing area; confirm pickup when ordering",
@@ -8752,6 +8755,7 @@
     "notes": "Review 2026-11-27: Spicy Parmesan garlic spicy bowl, 8.7/10, visually verified. Approximate Lansing-area pin only, not a kitchen or pickup address. Phil identifies Lansing in the review. Public ordering instructions explicitly provide the full pickup/delivery location only after ordering: https://linktr.ee/DearPhal . Confirm actual pickup instructions before traveling. Coordinates rounded from the public Lansing locality point; no residential address inferred."
   },
   {
+    "requestType": "add",
     "name": "Triano's Pizza",
     "score": 8,
     "subtitle": "Breaded steak sandwich",
@@ -8768,6 +8772,7 @@
     "notes": "Review 2026-11-25: Breaded steak sandwich; 8.0/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03."
   },
   {
+    "requestType": "add",
     "name": "Kuma's Corner",
     "score": 5.5,
     "subtitle": "Sleep Burger",
@@ -8784,6 +8789,7 @@
     "notes": "Review 2026-11-23: Sleep Burger; 5.5/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03."
   },
   {
+    "requestType": "add",
     "name": "Hubby's Dog House",
     "score": 8,
     "subtitle": "Char dogs: French Poodle, Street Dog and classic Chicago char dog; overall 8.0/10",
@@ -8800,6 +8806,7 @@
     "notes": "Review 2026-11-20: Char dogs: French Poodle, Street Dog and classic Chicago char dog; overall 8.0/10; 8.0/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03. 8.0 is the overall dogs rating, not an inferred individual rating for each dog. Caption calls the first dog Pink Poodle; audio calls it French Poodle."
   },
   {
+    "requestType": "add",
     "name": "Mama Ruth's Soul Food",
     "score": 9.1,
     "subtitle": "Baked turkey leg combo with mac and cheese and turkey sausage cabbage",
@@ -8816,6 +8823,7 @@
     "notes": "Review 2026-11-18: Baked turkey leg combo with mac and cheese and turkey sausage cabbage; 9.1/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03."
   },
   {
+    "requestType": "add",
     "name": "Cupán Tae",
     "score": 8,
     "subtitle": "Full Irish Breakfast",
@@ -8832,6 +8840,7 @@
     "notes": "Review 2026-11-11: Full Irish Breakfast; 8.0/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03. Café entrance is 6348 W Gunnison St, adjacent to Gaelic Imports at 6346; official shared location is 6346–6348."
   },
   {
+    "requestType": "add",
     "name": "Chickies Beef",
     "score": 8.1,
     "subtitle": "Italian beef with hot peppers",
@@ -8848,6 +8857,7 @@
     "notes": "Review 2026-11-09: Italian beef with hot peppers; 8.1/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03."
   },
   {
+    "requestType": "add",
     "name": "Capriotti's Sandwich Shop",
     "score": 7.5,
     "subtitle": "Hot Bobbie Thanksgiving sandwich",
@@ -8864,6 +8874,7 @@
     "notes": "Review 2026-11-06: Hot Bobbie Thanksgiving sandwich; 7.5/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03. Review audio identifies Lincoln Park; matched the Fullerton Avenue branch."
   },
   {
+    "requestType": "add",
     "name": "Olympus Gyros",
     "score": 8.3,
     "subtitle": "Gyro sandwich",
@@ -8880,6 +8891,7 @@
     "notes": "Review 2026-11-04: Gyro sandwich; 8.3/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03."
   },
   {
+    "requestType": "add",
     "name": "Mak's House",
     "score": 8,
     "subtitle": "El Chingon burger",
@@ -8896,6 +8908,7 @@
     "notes": "Review 2026-11-02: El Chingon burger; 8.0/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03."
   },
   {
+    "requestType": "add",
     "name": "Eastern Style Pizza",
     "score": 7.6,
     "subtitle": "Philly cheesesteak grinder",
@@ -8912,6 +8925,7 @@
     "notes": "Review 2026-10-30: Philly cheesesteak grinder; 7.6/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03."
   },
   {
+    "requestType": "add",
     "name": "Red Star Liquor and Deli",
     "score": 8.4,
     "subtitle": "Italian sandwich with mayo, hot giardiniera and mozzarella",
@@ -8928,6 +8942,7 @@
     "notes": "Review 2026-10-28: Italian sandwich with mayo, hot giardiniera and mozzarella; 8.4/10. Score visually verified from on-screen card; address and business pin checked 2026-12-03."
   },
   {
+    "requestType": "add",
     "name": "The Slice Spot",
     "score": 7.6,
     "subtitle": "Cheese slice: 7.6/10; Chi-town: 7.9/10; garlic white: 7.8/10; Jersey: 7.7/10",
