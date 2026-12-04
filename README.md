@@ -12,16 +12,17 @@ The site turns Phil Goode's review posts into a browsable restaurant map and lis
 
 ## Current Project State
 
-As of 2026-10-24, the canonical dataset contains **512 locations**: **511 with verified business coordinates** and **Casazza House Pizza with a clearly labeled approximate Wrigleyville-area pin**.
+As of 2026-12-03, the shared dataset contains **527 locations**: **525 business-coordinate points** and **two explicitly approximate area pins, Casazza in Wrigleyville and Dear Phal in Lansing**.
 
-- Score tiers: 40 at 9.0+, 336 in 8.x, 134 in 7.x, and two below 7.0
-- All 512 records have map coordinates and review URLs; 511 have subtitles and `googlePlaceUrl`; 282 have a stored `directionsUrl`
-- Source types: 426 `structured-data`, 58 `sheet`, 28 `manual`
-- Added the missing recent reviews, including India Foodie, and updated Rand Red Hots (7.8), Pizza Boy Chicago (8.4 sandwich / 7.9 slice), and 7 Wings Co (8.5, formerly Fry N' Wings). Earlier review details are retained in notes.
-- Repaired Wing Works' coordinates and city (Palos Heights), plus Gianorio's Deli's missing coordinates. India Foodie's 8.2 score, Tikka Masala category and exact business coordinates are corrected.
-- Casazza's 8.7 review is included with **area-only** location text. Its pin is not a kitchen or pickup address; confirm instructions through [Casazza's ordering page](https://www.hotplate.com/casazzahousepizza) before traveling.
-- The mobile app's preview/production configuration uses this repository's root `locations.json`. A fresh app launch fetches the live feed, with cached snapshot and bundled seed fallbacks if unavailable. Fully close and reopen an already-running app to refresh its in-memory snapshot. No new app binary is required for this data publication.
-- [October 24 publication details](docs/updates/2026-10-24-map-data.md) record the data changes and location caveat.
+- December batch: 15 new locations and two newer reviews on existing pins; 510 other public records preserved.
+- Score tiers: 40 at 9.0+, 346 in 8.x, 138 in 7.x, and three below 7.0.
+- All 527 have coordinates and review URLs; 526 have subtitles/`googlePlaceUrl`; 282 have stored `directionsUrl`.
+- Source types: 426 `structured-data`, 58 `sheet`, 43 `manual`.
+- Hello Shawarma: crispy chicken wrap 7.2, retaining the earlier Bashka 9.0 review in notes. Tony and Tina's Deli: Thanksgrinder 8.4, retaining the earlier Italian sub 8.4 review in notes.
+- The Slice Spot: cheese 7.6 (primary map score), Chi-town 7.9, garlic white 7.8, Jersey 7.7. Hubby's Dog House: overall dogs rating 8.0. Kuma's 5.5 applies to the reviewed Sleep Burger.
+- Dear Phal's Lansing pin is area-only. Its [ordering page](https://linktr.ee/DearPhal) provides pickup details after ordering. Casazza's [ordering page](https://www.hotplate.com/casazzahousepizza) provides its pickup instructions; neither area pin claims an exact kitchen address.
+- The mobile app consumes this repository's root `locations.json`. Fully close/reopen a running app online to load the new collection. Cached/bundled offline data may be older; no new app binary is required.
+- [December 3 review list and publication details](docs/updates/2026-12-03-map-data.md); [October 24 update history](docs/updates/2026-10-24-map-data.md).
 
 Current source-of-truth layout:
 
