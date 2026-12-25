@@ -12,17 +12,17 @@ The site turns Phil Goode's review posts into a browsable restaurant map and lis
 
 ## Current Project State
 
-As of 2026-12-03, the shared dataset contains **527 locations**: **525 business-coordinate points** and **two explicitly approximate area pins, Casazza in Wrigleyville and Dear Phal in Lansing**.
+As of December 25, 2026, the [map](https://retro-ace.github.io/Super-Goode-Map/) covers **536 locations**. The [December 25 review list](docs/updates/2026-12-25-map-data.md) includes nine new places and a return to Windy City Burger Social Club.
 
-- December batch: 15 new locations and two newer reviews on existing pins; 510 other public records preserved.
-- Score tiers: 40 at 9.0+, 346 in 8.x, 138 in 7.x, and three below 7.0.
-- All 527 have coordinates and review URLs; 526 have subtitles/`googlePlaceUrl`; 282 have stored `directionsUrl`.
-- Source types: 426 `structured-data`, 58 `sheet`, 43 `manual`.
-- Hello Shawarma: crispy chicken wrap 7.2, retaining the earlier Bashka 9.0 review in notes. Tony and Tina's Deli: Thanksgrinder 8.4, retaining the earlier Italian sub 8.4 review in notes.
-- The Slice Spot: cheese 7.6 (primary map score), Chi-town 7.9, garlic white 7.8, Jersey 7.7. Hubby's Dog House: overall dogs rating 8.0. Kuma's 5.5 applies to the reviewed Sleep Burger.
-- Dear Phal's Lansing pin is area-only. Its [ordering page](https://linktr.ee/DearPhal) provides pickup details after ordering. Casazza's [ordering page](https://www.hotplate.com/casazzahousepizza) provides its pickup instructions; neither area pin claims an exact kitchen address.
-- The mobile app consumes this repository's root `locations.json`. Fully close/reopen a running app online to load the new collection. Cached/bundled offline data may be older; no new app binary is required.
-- [December 3 review list and publication details](docs/updates/2026-12-03-map-data.md); [October 24 update history](docs/updates/2026-10-24-map-data.md).
+- The Windy City Cheesesteak scored 8.4. The April Smash Burger review and its 8.3 rating remain in the same listing’s notes.
+- Sonora Dogz has separate scores for the Original (8.3) and Norteño (8.0). The pin marks the [seasonal truck’s Maywood stop](https://linktr.ee/sonoradogz). Check its schedule before traveling.
+- All 536 locations have coordinates and review links. Of these, 534 point to business locations, including the seasonal stop. Casazza in Wrigleyville and Dear Phal in Lansing have explicitly approximate area pins.
+- The collection has 40 ratings of 9.0 or higher, 350 in the 8s, 143 in the 7s and three below 7.0.
+- 535 listings have subtitles and 535 have `googlePlaceUrl`. Another directions field, `directionsUrl`, is populated on 282 listings.
+- There are 426 `structured-data`, 58 `sheet` and 52 `manual` records.
+- [Dear Phal](https://linktr.ee/DearPhal) and [Casazza](https://www.hotplate.com/casazzahousepizza) provide pickup instructions through their ordering pages.
+- The mobile app reads the root `locations.json`. Fully close and reopen it online for fresh reviews. Cached and bundled offline copies may be older.
+- Earlier releases include the [December 3 reviews](docs/updates/2026-12-03-map-data.md) and the [October 24 update](docs/updates/2026-10-24-map-data.md).
 
 Current source-of-truth layout:
 
