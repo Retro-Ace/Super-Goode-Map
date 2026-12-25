@@ -8,7 +8,7 @@ Static restaurant map for Phil Goode's reviews, built as a GitHub Pages site wit
 
 ## Overview
 
-The site turns Phil Goode's review posts into a browsable restaurant map and list that works on desktop and mobile. Visitors can search by restaurant name, city, or dish, filter by score, sort results, watch review videos, and tap `Get directions` to open Google Maps.
+Explore Phil Goode’s restaurant reviews on the [Super Goode Map](https://retro-ace.github.io/Super-Goode-Map/). Find a dish nearby, watch the review, save a place or share the exact pin.
 
 ## Current Project State
 
@@ -31,42 +31,22 @@ Current source-of-truth layout:
 - CSV export: [`super_goode_locations.csv`](super_goode_locations.csv)
 - Embedded fallback snapshot: [`index.html`](index.html)
 
-The app first tries `./data/locations.json`, then falls back to `./locations.json`, and finally uses the embedded snapshot in `index.html` if the shared JSON files cannot be loaded.
+The web map first tries `./data/locations.json`, then falls back to `./locations.json`, and finally uses the embedded snapshot in `index.html` if the shared JSON files cannot be loaded.
 
-## Map background
+## Explore the map
 
-The web map uses the standard OpenStreetMap tile layer with visible attribution. This replaces the previous CARTO background that returned API-key-required images during publication checks. Search, pins, popups and map controls keep their existing behavior.
+- Tap a numbered group to zoom in. The ring shows the highest score tier in the group. A gold ring means at least one review scored 9.0 or higher. Move the map and choose **Search this area** to limit the list to the visible region.
+- Search in either order, such as `Chicago pizza` or `pizza Chicago`. Choose from 12 food categories based on restaurant names and review descriptions. Combine them with the minimum score, **Top picks** (9.0 and up), **Latest** or **Near me**. **Pick for me** chooses from the current results.
+- **Nearest to me** sorts by distance. **Near me** limits results to 10 miles. On desktop, **Use my location** also applies this limit. On mobile, the location button only recenters the map. Use **Fit pins** to see all matches.
+- Tap a review cover to watch the video. Six locations have an earlier visit with its own dish, rating, date and review link. Use the heart to save places in this browser. Share a place to open its pin directly with a `#place=` link.
+- On mobile, switch between **Full map** and **Show list**. Expand results with the chevron or swipe the results heading. Keyboard users can skip straight to search or move between markers with the arrow keys.
+- **Directions** opens Google Maps. For 12 checked street-number conflicts, the web map uses the reviewed street address. Pop-ups, food trucks and approximate pickup areas have separate visit guidance.
 
-## What The Site Does Now
-
-- Renders restaurant pins on a Leaflet map with score-tier colors
-- Shows a card list with score, subtitle, address, review link, and map actions
-- Searches across restaurant name, city, and dish or subtitle text
-- Supports case-insensitive normalized matching for search terms
-- Filters by score and sorts by highest score, lowest score, A to Z, or nearest to the user
-- Uses `Get directions` with the current priority: `googlePlaceUrl` -> `directionsUrl` -> generated Google Maps fallback
-- Opens review videos in a new tab
-- Includes a true mobile full-map mode with `Show full map` / `Show list`
-
-## Mobile Experience
-
-The current mobile web layout is intentionally map-first and compact:
-
-- white top branding bar with the current headshot and logo assets
-- shorter map block for better search and results visibility
-- on-map overlay `Fit` and `Locate` buttons
-- dark controls block for search, score filter, and sort
-- white scrolling results area with dark restaurant cards
-
-Important mobile behavior details:
-
-- the on-map `Locate` button recenters and zooms to the user's location only
-- it does not turn on nearby filtering or reduce the visible result count
-- the desktop controls still keep the larger inline location buttons
+The site uses Leaflet with OpenStreetMap tiles and visible attribution. Results load in batches of 24. Review dates and previous visits are keyed by post ID in `assets/map/review-media.js`. For new reviews, add a web-optimized cover in `assets/map/covers/` and the corresponding date separately from the restaurant refresh. Reviews without this metadata keep a video link and sort after dated reviews in **Latest**.
 
 ## Analytics
 
-Google Analytics 4 is installed directly in [`index.html`](index.html) with a guarded helper so blocked analytics requests do not break the site.
+The hosted map loads Google Analytics 4 from `index.html` and uses guarded event handlers in `assets/map/browse.js`. Local previews skip the analytics tag.
 
 The current custom events are:
 
@@ -109,7 +89,7 @@ The canonical JSON dataset currently uses:
 - `confidence`
 - `notes`
 
-`googlePlaceUrl` is now the preferred Google Maps field. `directionsUrl` remains the stored fallback when present, and the UI still generates a final Google Maps fallback at runtime when needed.
+For standard directions, `googlePlaceUrl` is the preferred Google Maps field. `directionsUrl` remains the stored fallback when present, and the UI still generates a final Google Maps fallback at runtime when needed.
 
 ## Intake And Sync Workflow
 
@@ -166,13 +146,14 @@ That refresh keeps these files aligned:
 
 The sheet-sync workflow now uses that same refresh path before committing, so approved add and remove requests can keep the JSON mirror, CSV export, and embedded fallback snapshot in sync automatically.
 
-The CSV export keeps its existing header order and legacy columns while exporting current dataset fields like `googlePlaceUrl`. Review-specific metadata is preserved only when normalized name, street address and review shortcode match, preventing older review dates or media from being copied into a repeat visit or a different branch. CSV media paths identify an optional local archive; archive videos/thumbnails are not uploaded as part of this site update.
+The CSV export keeps its existing header order and legacy columns while exporting current dataset fields like `googlePlaceUrl`. Review-specific metadata is preserved only when normalized name, street address and review shortcode match, preventing older review dates or media from being copied into a repeat visit or a different branch. The CSV media paths describe an optional archive. The web map uses separate WebP covers. Original videos and full-resolution covers stay outside the site.
 
 ## Repository Structure
 
 In this repo, `data/locations.json` is the canonical dataset, `locations.json` is the mirror fallback, and `super_goode_locations.csv` is an export artifact.
 
-- [`index.html`](index.html): static app shell, mobile and desktop UI, and embedded fallback data
+- `index.html` contains the page shell and embedded location fallback.
+- `assets/map/` contains the map and list logic, styles, review metadata, optimized brand images and 542 review covers.
 - [`data/locations.json`](data/locations.json): canonical dataset
 - [`locations.json`](locations.json): required mirror fallback
 - [`super_goode_locations.csv`](super_goode_locations.csv): export-only CSV view of the current dataset
